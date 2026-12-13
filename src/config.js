@@ -10,7 +10,7 @@ module.exports = {
   // Google AdSense. Leave empty until approved. Example: 'ca-pub-1234567890123456'
   adsenseClient: '',
   // Google Search Console verification code (content of the meta tag). Optional.
-  googleVerification: '',
+  googleVerification: '0IaN8k7-ig_kYH5UipVwk73py3nDreXJLdvZJMbHiIU',
   lastUpdated: '2026-12-12',
   assetVersion: '2',
 };
