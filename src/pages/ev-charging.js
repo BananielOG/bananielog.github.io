@@ -1,7 +1,7 @@
 module.exports = {
   type: 'tool',
   slug: 'ev-charging-cost-calculator',
-  order: 5,
+  order: 4,
   icon: 'bolt',
   short: 'EV Charging Cost Calculator',
   blurb: 'Cost per charge, per km and vs. gasoline',

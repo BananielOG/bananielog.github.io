@@ -1,7 +1,7 @@
 module.exports = {
   type: 'tool',
   slug: 'fuel-economy-converter',
-  order: 2,
+  order: 3,
   icon: 'gauge',
   short: 'Fuel Economy Converter',
   blurb: 'MPG (US/UK) ↔ L/100 km ↔ km/L',

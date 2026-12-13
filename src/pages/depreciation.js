@@ -1,7 +1,7 @@
 module.exports = {
   type: 'tool',
   slug: 'car-depreciation-calculator',
-  order: 6,
+  order: 9,
   icon: 'trend',
   short: 'Car Depreciation Calculator',
   blurb: 'Estimate future value year by year',

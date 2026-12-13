@@ -1,7 +1,7 @@
 module.exports = {
   type: 'tool',
   slug: 'car-loan-calculator',
-  order: 3,
+  order: 5,
   icon: 'loan',
   short: 'Car Loan Calculator',
   blurb: 'Monthly payment, total interest, schedule',

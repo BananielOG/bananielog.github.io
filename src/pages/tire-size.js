@@ -1,7 +1,7 @@
 module.exports = {
   type: 'tool',
   slug: 'tire-size-calculator',
-  order: 4,
+  order: 10,
   icon: 'tire',
   short: 'Tire Size Calculator',
   blurb: 'Compare sizes and speedometer error',

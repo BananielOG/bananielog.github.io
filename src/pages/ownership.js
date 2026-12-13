@@ -1,7 +1,7 @@
 module.exports = {
   type: 'tool',
   slug: 'car-cost-of-ownership-calculator',
-  order: 7,
+  order: 8,
   icon: 'route',
   short: 'Cost of Ownership Calculator',
   blurb: 'True yearly, monthly and per-km car cost',
